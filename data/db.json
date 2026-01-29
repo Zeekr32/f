@@ -1,0 +1,142 @@
+{
+  "cars": [
+    {
+      "id": "1769644863562",
+      "name": "golf 7",
+      "specs": {
+        "hp": "250",
+        "stage": "2",
+        "engine": "2.0 TDI",
+        "year": "2016"
+      },
+      "mods": {},
+      "image": "/uploads/1769644863555-bmw-m5-limousine-light-2024-flyout.png",
+      "gallery": [],
+      "settings": {
+        "show_investment": true,
+        "comments_enabled": true
+      },
+      "stats": {
+        "scans": 8,
+        "likes": 2
+      },
+      "createdAt": "2026-01-29T00:01:03.562Z"
+    },
+    {
+      "id": "1769645638204",
+      "name": "Audi A8",
+      "specs": {
+        "hp": "320",
+        "stage": "1",
+        "engine": "2.0 TDI",
+        "year": "2025",
+        "transmission": "Auto",
+        "km": "0"
+      },
+      "mods": {
+        "Turbo": "ispo",
+        "nitro": "boost",
+        "exhasuht": "sfhsaihfhais",
+        "sagjiag": "gdashgiahdg"
+      },
+      "image": "/uploads/1769645638199-622871418_25464344793261625_2835663594600826612_n.jpg",
+      "gallery": [],
+      "settings": {
+        "show_investment": true,
+        "comments_enabled": true
+      },
+      "stats": {
+        "scans": 12,
+        "likes": 0
+      },
+      "createdAt": "2026-01-29T00:13:58.204Z"
+    },
+    {
+      "id": "1769645849139",
+      "name": "sadasd",
+      "specs": {
+        "hp": "asdasd",
+        "stage": "dasd",
+        "engine": "2.0 TDI",
+        "year": "2025"
+      },
+      "mods": {},
+      "image": "/uploads/1769645849137-620079812_25464344763261628_8237120048381217017_n.jpg",
+      "gallery": [],
+      "settings": {
+        "show_investment": true,
+        "comments_enabled": true
+      },
+      "stats": {
+        "scans": 5,
+        "likes": 0
+      },
+      "createdAt": "2026-01-29T00:17:29.139Z"
+    },
+    {
+      "id": "1769645983997",
+      "name": "Kia Venga",
+      "specs": {
+        "hp": "140",
+        "stage": "2",
+        "engine": "2.0 TDI",
+        "year": "2025"
+      },
+      "mods": {
+        "vlera": "2000",
+        "shpejtesi": "6",
+        "top speed": "240",
+        "kuaj fuqi": "200"
+      },
+      "image": "/uploads/1769645983995-593360661_2018657295653302_8253199706322273660_n.jpg",
+      "gallery": [],
+      "settings": {
+        "show_investment": true,
+        "comments_enabled": true
+      },
+      "stats": {
+        "scans": 16,
+        "likes": 0
+      },
+      "createdAt": "2026-01-29T00:19:43.997Z"
+    },
+    {
+      "id": "1769646239931",
+      "name": "AUDI A8",
+      "specs": {
+        "hp": "850",
+        "stage": "1",
+        "engine": "3.0",
+        "year": "2020",
+        "transmission": "AUTOMATIK",
+        "km": "150000"
+      },
+      "mods": {
+        "NITRO": "BOOST",
+        "INVESTIM": "3000 EURO",
+        "FARA": "XENON"
+      },
+      "image": "/uploads/1769646239929-622871418_25464344793261625_2835663594600826612_n.jpg",
+      "gallery": [],
+      "settings": {
+        "show_investment": true,
+        "comments_enabled": true
+      },
+      "stats": {
+        "scans": 34,
+        "likes": 3
+      },
+      "createdAt": "2026-01-29T00:23:59.931Z",
+      "status": "CHILL MODE",
+      "contacts": {
+        "whatsapp": "+38344893234",
+        "instagram": ""
+      }
+    }
+  ],
+  "comments": [],
+  "settings": {
+    "show_investment": true,
+    "comments_enabled": true
+  }
+}
